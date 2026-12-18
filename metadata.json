@@ -1,0 +1,8 @@
+{
+  "name": "HR Metrics \u0026 Predictive Analytics",
+  "description": "This Week 4 HR Metrics \u0026 Predictive Analytics project develops and validates an end-to-end supervised machine learning pipeline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
